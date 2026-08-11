@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Hutreal</title>
+    <link rel="shortcut icon" href="/gambar/icon.png" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <h1><b>pizza Hutreal</b></h1>
+      <img src="/gambar/icon.png" alt="gambar pizza" width="200" height="200" />
+      <p>
+        <mark><b>isi formulir di bawah ini</b></mark>
+      </p>
+
+      <nav>
+        <a href="#order">pesan pizza</a>
+        <a href="#about">kontak Kami</a> |
+        <a href="#menu">lihat menu</a>
+      </nav>
+      <hr />
+    </header>
+
+    <!-- section: promotion -->
+    <section>
+      <h3>promo pizza hari ini!!!</h3>
+      <img src="/gambar/promooo.jpg" alt="gambar promo hari ini" />
+      <p>
+        <mark>promo spesial!</mark> beli 2 lebih hemat kalo beli sendiri karena
+        gaada yang minta
+      </p>
+
+      <ul>
+        <li>pizza terempuk</li>
+        <li>pizza terfavorit</li>
+        <li>termurah di dunia</li>
+        <li>di sponsori oleh idn</li>
+        <li>MIkhail yang bikin sendiri</li>
+        <li>beli sendiri pizza</li>
+      </ul>
+    </section>
+
+    <!-- section: menu -->
+    <section id="menu">
+      <h3>menu pizza</h3>
+      <p><mark>menu pizza</mark> yang tersedia di pizza hat</p>
+      <table border="1">
+        <tr>
+          <th>nama</th>
+          <th>ukuran</th>
+          <th>harga</th>
+        </tr>
+
+        <tr>
+          <td>detroit pizza</td>
+          <td>large</td>
+          <td>Rp 75.000</td>
+        </tr>
+        <tr>
+          <td>hidup jokowi pizza</td>
+          <td>medium</td>
+          <td>Rp 100.000</td>
+        </tr>
+        <tr>
+          <td>pizza normal</td>
+          <td>large</td>
+          <td>Rp 10.000</td>
+        </tr>
+        <tr>
+          <td>rock pizza</td>
+          <td>Huge</td>
+          <td>Rp 10.000.000</td>
+        </tr>
+        <tr>
+          <td>antek antek pizza</td>
+          <td>various</td>
+          <td>Rp 100.000.000.000</td>
+        </tr>
+        <tr>
+          <td>carpet flavoured pizza</td>
+          <td>large</td>
+          <td>Rp 1.000.000.000</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- section: form -->
+    <section id="order">
+      <h3>form pemesanan</h3>
+      <form action="https://formspree.io/f/xdennrgw" method="POST">
+        <label for="pemesan">Nama Pemesan:</label><br>
+        <input type="text" id="pemesan" name="pemesan"/><br /><br />
+
+        <label for="email">Email Anda:</label><br>
+        <input type="email" id="email" name="email"/><br><br>
+
+        <label for="ukuran">Ukuran Pizza:</label><br>
+        <select id="ukuran">
+          <option value="Small">Small</option>
+          <option value="Medium">Medium</option>
+          <option value="Large">Large</option>
+          <option value="Huge">Huge</option>
+          <option value="Various">Various(for antek antek pizza only)</option>
+        </select><br><br>
+
+        <label for="topping">Topping:</label><br>
+        <br><input type="checkbox" id="topping" name="topping" value="jamur"/> jamur +Rp5.000
+        <br><input type="checkbox" id="topping" name="topping" value="sosis"/> sosis +Rp3.000
+        <br><input type="checkbox" id="topping" name="topping" value="keju"/> keju +Rp4.000
+        <br><input type="checkbox" id="topping" name="topping" value="pepperoni"/> pepperoni +Rp6.000
+        <br><input type="checkbox" id="topping" name="topping" value="bebek panggang"/> bebek panggang +Rp8.000
+        <br><input type="checkbox" id="topping" name="topping" value="daging sapi"/> daging sapi +Rp7.000
+        <br><input type="checkbox" id="topping" name="topping" value="batu bara"/> batu bara +Rp100.000
+        <br><input type="checkbox" id="topping" name="topping" value="garam"/> garam +Rp2.000
+        <br><input type="checkbox" id="topping" name="topping" value="batu bata"/> batu bata +Rp1.500
+        <br><input type="checkbox" id="topping" name="topping" value="edible gold"/> edible gold +Rp1.000.000<br><br>
+
+        <label for="">Pilih Jenis saus:</label><br>
+        <input type="radio" name="saus" id="saus" value="saus tomat"/> saus tomat<br>
+        <input type="radio" name="saus" id="saus" value="saus bbq"/> saus bbq<br>
+        <input type="radio" name="saus" id="saus" value="saus mayonaise"/> saus mayonaise<br>
+        <input type="radio" name="saus" id="saus" value="saus sambel"/> saus sambel<br>
+        <input type="radio" name="saus" id="saus" value="saus batu bara"/> saus batu bara<br>
+        <input type="radio" name="saus" id="saus" value="saus tukang kayu"/> saus tukang kayu<br>
+        <input type="radio" name="saus" id="saus" value="saus teriyaki"/> saus teriyaki<br>
+        <input type="radio" name="saus" id="saus" value="saus carpet"/> saus carpet<br>
+        <input type="radio" name="saus" id="saus" value="saus coding"/> saus coding<br><br>
+
+        <label for="">Pilih Jenis pizza:</label><br>
+        <input type="radio" name="pizza" id="pizza" value="detroit pizza"/> detroit pizza<br>
+        <input type="radio" name="pizza" id="pizza" value="hidup jokowi pizza"/> hidup jokowi pizza<br>
+        <input type="radio" name="pizza" id="pizza" value="pizza normal"/> pizza normal<br>
+        <input type="radio" name="pizza" id="pizza" value="rock pizza"/> rock pizza<br>
+        <input type="radio" name="pizza" id="pizza" value="antek antek pizza"   /> antek antek pizza<br>
+        <input type="radio" name="pizza" id="pizza" value="carpet flavoured pizza"/> carpet flavoured pizza<br><br>
+
+
+    
+        <label for="">catatan:</label>
+        <br><textarea name="catatan" id="" cols="30" rows="5"></textarea><br>
+        <button type="submit">kirim sekarang</button>
+        </form>
+   </section>
+
+    <!-- section:contact-->
+    <section id="about">
+      <h3>kontak kami</h3>
+      <p>📍 Jl. Masjid Nur no. 11 rt. 009 rw. 010 grogol utara  kebayoran lama Jakarta selatan</p>
+      <p>📞 <a target="_blank" href="https://wa.me/6285177581380?text=Halo%20Saya%20Mau%20Pesan%20Pizza">+62 851-7758-1380</a></p>
+      <p>📧 <a target="_blank" href="mailto:inimikhail15@gmail.com">inimikhail15@gmail.com</a></p>
+    </section>
+    <!-- section:footer-->
+    <footer>
+      <hr>
+      <p>copyright &copy; 2026 pizza Hutreal, all rights reserved</p>
+    </footer>
+  </body>
+</html>
