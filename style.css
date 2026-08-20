@@ -8,7 +8,7 @@ body {
     padding: 0;
     text-align: center;
     background-color: #ff6363;
-    color: #252525;
+    color: #252525; 
     line-height: 1.6;
 }
 
@@ -59,10 +59,11 @@ li {
 }
 
 #linkB {
-    background-color: #010800;
     text-decoration:solid;
     font-size: 20px;
-    -webkit-text-stroke: #ffffff 1px;
+    -webkit-text-stroke: #0a0a0a 1px;
+    font-family: fantasy;
+    text-shadow: 20px 20px 15px rgb(0, 0, 0);
 }
 
 /* menu style */
